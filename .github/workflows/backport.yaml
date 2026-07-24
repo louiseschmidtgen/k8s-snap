@@ -39,8 +39,7 @@ jobs:
 
       - name: Create backport pull requests
         id: create_backports
-        # v3.2.0
-        uses: korthout/backport-action@436145e922f9561fc5ea157ff406f21af2d6b363 # v3.2.0
+        uses: korthout/backport-action@436145e922f9561fc5ea157ff406f21af2d6b363 # v3.2.0 # v3.2.0
         with:
           # Set (default) action parameters explicitly.
           branch_name: backport-${pull_number}-to-${target_branch}
